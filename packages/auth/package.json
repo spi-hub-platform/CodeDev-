@@ -27,7 +27,7 @@
 	},
 	"dependencies": {
 		"@better-auth/expo": "1.4.18",
-		"@better-auth/oauth-provider": "1.4.18",
+		"@better-auth/oauth-provider": "1.6.5",
 		"@better-auth/stripe": "1.4.18",
 		"@superset/db": "workspace:*",
 		"@superset/email": "workspace:*",
@@ -39,7 +39,7 @@
 		"@upstash/redis": "^1.34.3",
 		"better-auth": "1.4.18",
 		"dotenv": "^17.3.1",
-		"drizzle-orm": "0.45.1",
+		"drizzle-orm": "0.45.2",
 		"resend": "^4.0.1",
 		"stripe": "^20.2.0",
 		"zod": "^4.3.5"
